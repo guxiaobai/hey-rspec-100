@@ -13,3 +13,6 @@
 
 
 * <https://rspec.info/>
+* <https://rspec.ruby-lang.org.cn/>
+* [Publisher: RSpec - Relish](https://relishapp.com/rspec/)
+* [Better Specs](https://www.betterspecs.org/)
