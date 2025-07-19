@@ -2,7 +2,7 @@
 
 |本期版本|上期版本
 |:---:|:---:|
-`Tue Mar 11 10:39:30 CST 2025` | `Fri Oct 13 18:39:14 CST 2023`
+`Sat Jul 19 12:54:00 CST 2025` | `Fri Oct 13 18:39:14 CST 2023`
 
 ## 利用 Command line 來創建你的 RSpec 資料夾
 
